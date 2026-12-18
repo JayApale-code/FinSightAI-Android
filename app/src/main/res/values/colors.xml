@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_primary">#10B981</color>
+    <color name="emerald_dark">#047857</color>
+    <color name="navy_bg">#0B1426</color>
+    <color name="light_bg">#EAF2F7</color>
+    <color name="surface_card">#F5FFFFFF</color>
+    <color name="text_primary">#0F1B2E</color>
+    <color name="text_muted">#5C6B82</color>
+    <color name="white">#FFFFFF</color>
+</resources>

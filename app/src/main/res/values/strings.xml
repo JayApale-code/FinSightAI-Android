@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FinSight AI</string>
+
+    <!-- Replace this with your permanent Render URL (e.g. https://finsight-ai-xxxx.onrender.com/login.html) once deployed -->
+    <string name="finsight_web_url">https://finsight-ai-production-8add837f.up.railway.app/login.html</string>
+
+    <string name="loading_title">Opening FinSight AI</string>
+    <string name="loading_subtitle">Connecting to your smart finance dashboard...</string>
+    <string name="waking_subtitle">Waking up the server (first load on free tier can take ~45s)...</string>
+    <string name="error_title">Unable to reach FinSight AI</string>
+    <string name="error_subtitle">Check your internet connection or wait a moment for the server to wake up, then tap Retry.</string>
+    <string name="retry_button">Retry</string>
+</resources>
