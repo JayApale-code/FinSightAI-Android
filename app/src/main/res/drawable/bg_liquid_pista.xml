@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Base pista-white to soft mint gradient -->
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="135"
-                android:startColor="#F1F8F3"
-                android:centerColor="#E5F3EB"
-                android:endColor="#D5EBE0" />
+                android:startColor="@color/grad_bg_start"
+                android:centerColor="@color/grad_bg_mid"
+                android:endColor="@color/grad_bg_end" />
         </shape>
     </item>
-    <!-- Soft emerald ambient orb top-right -->
     <item
         android:left="140dp"
         android:top="-120dp"
@@ -20,11 +18,10 @@
             <gradient
                 android:type="radial"
                 android:gradientRadius="260dp"
-                android:startColor="#3010B981"
+                android:startColor="@color/orb_emerald_start"
                 android:endColor="#0010B981" />
         </shape>
     </item>
-    <!-- Soft mint highlight orb bottom-left -->
     <item
         android:left="-120dp"
         android:top="480dp"
@@ -34,7 +31,7 @@
             <gradient
                 android:type="radial"
                 android:gradientRadius="240dp"
-                android:startColor="#26047857"
+                android:startColor="@color/orb_deep_start"
                 android:endColor="#00047857" />
         </shape>
     </item>

@@ -4,7 +4,7 @@
     android:id="@+id/rootLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/navy_bg">
+    android:background="@color/pista_bg_top">
 
     <WebView
         android:id="@+id/webView"
@@ -29,12 +29,28 @@
         app:trackColor="#1A10B981"
         app:trackThickness="3dp" />
 
+    <!-- Top-Left Liquid Glass Back Button (shown on EVERY page except Dashboard/Login) -->
+    <ImageButton
+        android:id="@+id/btnWebBack"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_icon_circle"
+        android:contentDescription="@string/close"
+        android:elevation="12dp"
+        android:padding="10dp"
+        android:src="@drawable/ic_arrow_back"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
     <!-- Initial loading / cold-start wake-up overlay -->
     <LinearLayout
         android:id="@+id/loadingOverlay"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:background="@color/navy_bg"
+        android:background="@drawable/bg_liquid_pista"
         android:gravity="center"
         android:orientation="vertical"
         android:padding="28dp"
@@ -56,7 +72,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:text="@string/loading_title"
-            android:textColor="@color/white"
+            android:textColor="@color/text_primary"
             android:textSize="20sp"
             android:textStyle="bold" />
 
@@ -67,7 +83,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="@string/loading_subtitle"
-            android:textColor="#9AA8BC"
+            android:textColor="@color/text_muted"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -76,7 +92,7 @@
         android:id="@+id/errorOverlay"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:background="@color/navy_bg"
+        android:background="@drawable/bg_liquid_pista"
         android:gravity="center"
         android:orientation="vertical"
         android:padding="28dp"
@@ -90,7 +106,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/error_title"
-            android:textColor="@color/white"
+            android:textColor="@color/text_primary"
             android:textSize="19sp"
             android:textStyle="bold" />
 
@@ -100,7 +116,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="@string/error_subtitle"
-            android:textColor="#9AA8BC"
+            android:textColor="@color/text_muted"
             android:textSize="13sp" />
 
         <com.google.android.material.button.MaterialButton
@@ -114,14 +130,24 @@
             app:cornerRadius="12dp" />
     </LinearLayout>
 
-    <!-- Floating Liquid Glass quick-action pill for UPI Pay & History -->
+    <!-- Bottom-to-Top Floating Liquid Glass Popup Menu -->
+    <include
+        layout="@layout/overlay_floating_menu"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- SINGLE Central Bottom Control Pill: Menu | Pay -->
     <LinearLayout
         android:id="@+id/upiQuickNav"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
         android:background="@drawable/bg_floating_nav"
-        android:elevation="10dp"
+        android:elevation="18dp"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="6dp"
@@ -133,15 +159,38 @@
         app:layout_constraintStart_toStartOf="parent">
 
         <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOpenMenu"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="Menu"
+            android:textAllCaps="false"
+            android:textColor="@color/nav_menu_text"
+            android:textSize="13.5sp"
+            android:textStyle="bold"
+            app:cornerRadius="20dp"
+            app:icon="@drawable/ic_menu"
+            app:iconGravity="textStart"
+            app:iconPadding="6dp"
+            app:iconSize="18dp"
+            app:iconTint="@color/emerald_primary" />
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnQuickPay"
             android:layout_width="wrap_content"
             android:layout_height="40dp"
+            android:layout_marginStart="6dp"
             android:backgroundTint="@color/emerald_primary"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:minWidth="0dp"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
             android:text="@string/quick_pay"
             android:textAllCaps="false"
             android:textColor="@color/white"
@@ -153,28 +202,93 @@
             app:iconPadding="6dp"
             app:iconSize="18dp"
             app:iconTint="@color/white" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnQuickHistory"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content"
-            android:layout_height="40dp"
-            android:layout_marginStart="4dp"
-            android:insetTop="0dp"
-            android:insetBottom="0dp"
-            android:minWidth="0dp"
-            android:paddingStart="14dp"
-            android:paddingEnd="14dp"
-            android:text="@string/quick_history"
-            android:textAllCaps="false"
-            android:textColor="#E6FFFFFF"
-            android:textSize="13.5sp"
-            app:cornerRadius="20dp"
-            app:icon="@drawable/ic_history"
-            app:iconGravity="textStart"
-            app:iconPadding="6dp"
-            app:iconSize="18dp"
-            app:iconTint="@color/emerald_primary" />
     </LinearLayout>
+
+    <!-- Full-screen Liquid Glass Biometric Unlock Overlay -->
+    <FrameLayout
+        android:id="@+id/biometricLockOverlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_liquid_pista"
+        android:clickable="true"
+        android:elevation="24dp"
+        android:focusable="true"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="26dp"
+            android:layout_marginEnd="26dp"
+            android:background="@drawable/bg_glass_card"
+            android:elevation="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="28dp">
+
+            <FrameLayout
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:background="@drawable/bg_emerald_hero_card"
+                android:elevation="6dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/biometric_settings_desc"
+                    android:src="@drawable/ic_fingerprint" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/biometric_unlock_heading"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBiometricUnlockSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/biometric_unlock_subheading"
+                android:textColor="@color/text_muted"
+                android:textSize="13.5sp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBiometricUnlock"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_pay_button"
+                android:stateListAnimator="@null"
+                android:text="@string/biometric_unlock_button"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="15.5sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBiometricUsePassword"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/biometric_use_password_button"
+                android:textAllCaps="false"
+                android:textColor="@color/emerald_dark"
+                android:textSize="13.5sp" />
+        </LinearLayout>
+    </FrameLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

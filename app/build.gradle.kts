@@ -34,6 +34,7 @@ dependencies {
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
+    implementation(libs.biometric)
     implementation(libs.material)
 
     testImplementation(libs.junit)

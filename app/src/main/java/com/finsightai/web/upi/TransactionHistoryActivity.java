@@ -4,13 +4,18 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Color;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.activity.EdgeToEdge;
+import androidx.activity.SystemBarStyle;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.AppCompatButton;
@@ -47,24 +52,51 @@ public class TransactionHistoryActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        com.finsightai.web.theme.ThemeManager.applySystemBars(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_transaction_history);
 
         View root = findViewById(R.id.historyRoot);
+        View historyHeader = findViewById(R.id.historyHeader);
+        rvTransactions = findViewById(R.id.rvTransactions);
+        AppCompatButton btnNewPayment = findViewById(R.id.btnNewPayment);
+
+        int baseHeaderTop = historyHeader.getPaddingTop();
+        int baseHeaderLeft = historyHeader.getPaddingLeft();
+        int baseHeaderRight = historyHeader.getPaddingRight();
+        int baseListBottom = rvTransactions.getPaddingBottom();
+        int baseBtnBottomMargin = ((ViewGroup.MarginLayoutParams) btnNewPayment.getLayoutParams()).bottomMargin;
+
         ViewCompat.setOnApplyWindowInsetsListener(root, (view, windowInsets) -> {
-            Insets insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars());
-            view.setPadding(insets.left, insets.top, insets.right, insets.bottom);
-            return WindowInsetsCompat.CONSUMED;
+            Insets sysBars = windowInsets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout()
+            );
+
+            historyHeader.setPadding(
+                    baseHeaderLeft + sysBars.left,
+                    baseHeaderTop + sysBars.top,
+                    baseHeaderRight + sysBars.right,
+                    historyHeader.getPaddingBottom()
+            );
+            rvTransactions.setPadding(
+                    rvTransactions.getPaddingLeft(),
+                    rvTransactions.getPaddingTop(),
+                    rvTransactions.getPaddingRight(),
+                    baseListBottom + sysBars.bottom
+            );
+            ViewGroup.MarginLayoutParams btnParams = (ViewGroup.MarginLayoutParams) btnNewPayment.getLayoutParams();
+            btnParams.bottomMargin = baseBtnBottomMargin + sysBars.bottom;
+            btnNewPayment.setLayoutParams(btnParams);
+
+            return windowInsets;
         });
 
         database = UpiTransactionDatabase.getInstance(this);
 
         ImageButton btnBack = findViewById(R.id.btnHistoryBack);
-        AppCompatButton btnNewPayment = findViewById(R.id.btnNewPayment);
         tvTotalAmount = findViewById(R.id.tvTotalAmount);
         tvSummaryBreakdown = findViewById(R.id.tvSummaryBreakdown);
         emptyState = findViewById(R.id.emptyState);
-        rvTransactions = findViewById(R.id.rvTransactions);
         chipGroupFilters = findViewById(R.id.chipGroupFilters);
 
         adapter = new UpiTransactionAdapter(this::showDetailDialog);

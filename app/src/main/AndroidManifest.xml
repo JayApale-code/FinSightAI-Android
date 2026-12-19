@@ -15,6 +15,7 @@
     </queries>
 
     <application
+        android:name=".FinSightApplication"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -47,6 +48,78 @@
             android:exported="false"
             android:label="@string/history_title"
             android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="Settings"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.SplitDashboardActivity"
+            android:exported="false"
+            android:label="Split &amp; Settle"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.ConnectionsActivity"
+            android:exported="false"
+            android:label="Connections"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".split.GroupsActivity"
+            android:exported="false"
+            android:label="My Groups"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.CreateSplitActivity"
+            android:exported="false"
+            android:label="Create Split"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".split.SplitHistoryActivity"
+            android:exported="false"
+            android:label="Split History"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.SettlementsActivity"
+            android:exported="false"
+            android:label="Settlements"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.SplitAnalyticsActivity"
+            android:exported="false"
+            android:label="Shared Analytics"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.RecurringSplitsActivity"
+            android:exported="false"
+            android:label="Recurring Splits"
+            android:parentActivityName=".split.SplitDashboardActivity"
+            android:theme="@style/Theme.FinSightAIWeb.Upi" />
+
+        <activity
+            android:name=".split.SplitNotificationsActivity"
+            android:exported="false"
+            android:label="Notifications"
+            android:parentActivityName=".split.SplitDashboardActivity"
             android:theme="@style/Theme.FinSightAIWeb.Upi" />
 
     </application>

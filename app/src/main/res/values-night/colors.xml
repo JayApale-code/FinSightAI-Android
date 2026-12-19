@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_primary">#10B981</color>
+    <color name="emerald_dark">#34D399</color>
+    <color name="emerald_deep">#A7F3D0</color>
+    <color name="emerald_soft">#1A3A32</color>
+    <color name="emerald_glow">#3310B981</color>
+    <color name="navy_bg">#060D1A</color>
+    <color name="light_bg">#0D1B2A</color>
+    <color name="surface_card">#E6101F30</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Liquid Glass Dark Emerald Palette -->
+    <color name="pista_bg_top">#08131E</color>
+    <color name="pista_bg_mid">#0B1C24</color>
+    <color name="pista_bg_bottom">#081A18</color>
+    <color name="grad_bg_start">#07111C</color>
+    <color name="grad_bg_mid">#0B1E24</color>
+    <color name="grad_bg_end">#071916</color>
+    <color name="orb_emerald_start">#2E10B981</color>
+    <color name="orb_deep_start">#28059669</color>
+
+    <color name="pista_card_fill">#D9112232</color>
+    <color name="pista_card_solid">#10202F</color>
+    <color name="pista_input_fill">#142737</color>
+    <color name="glass_card_start">#E6122433</color>
+    <color name="glass_card_end">#D40E1F2A</color>
+    <color name="opt_card_start">#EB142838</color>
+    <color name="opt_card_end">#DA10222E</color>
+    <color name="sheet_start">#F20C1A26</color>
+    <color name="sheet_end">#F5122532</color>
+    <color name="icon_circle_bg">#E6152938</color>
+    <color name="pill_handle">#59FFFFFF</color>
+    <color name="menu_dim_bg">#8C02060C</color>
+
+    <color name="glass_stroke">#2EFFFFFF</color>
+    <color name="glass_stroke_emerald">#4D10B981</color>
+    <color name="glass_nav_bg">#EB0A1826</color>
+    <color name="glass_nav_stroke">#5910B981</color>
+    <color name="nav_menu_text">#F1F5F9</color>
+    <color name="spotlight_card_start">#FF0D9668</color>
+    <color name="spotlight_card_end">#FF064E3B</color>
+
+    <!-- Status colors tuned for dark surfaces -->
+    <color name="status_unverified_bg">#3A2B0A</color>
+    <color name="status_unverified_text">#FCD34D</color>
+    <color name="status_unverified_stroke">#D97706</color>
+
+    <color name="status_submitted_bg">#112847</color>
+    <color name="status_submitted_text">#93C5FD</color>
+    <color name="status_submitted_stroke">#3B82F6</color>
+
+    <color name="status_failed_bg">#3B1218</color>
+    <color name="status_failed_text">#FCA5A5</color>
+    <color name="status_failed_stroke">#EF4444</color>
+
+    <color name="status_cancelled_bg">#1E293B</color>
+    <color name="status_cancelled_text">#CBD5E1</color>
+    <color name="status_cancelled_stroke">#64748B</color>
+
+    <color name="status_unknown_bg">#291847</color>
+    <color name="status_unknown_text">#C4B5FD</color>
+    <color name="status_unknown_stroke">#8B5CF6</color>
+
+    <color name="divider_soft">#26FFFFFF</color>
+    <color name="chip_unchecked_bg">#152A36</color>
+    <color name="chip_checked_bg">#10B981</color>
+</resources>

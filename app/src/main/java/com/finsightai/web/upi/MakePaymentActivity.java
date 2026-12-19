@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
+import android.os.Build;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -17,6 +18,8 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.activity.EdgeToEdge;
+import androidx.activity.SystemBarStyle;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.AppCompatButton;
@@ -68,14 +71,40 @@ public class MakePaymentActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        com.finsightai.web.theme.ThemeManager.applySystemBars(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_make_payment);
 
         View root = findViewById(R.id.makePaymentRoot);
+        View headerBar = findViewById(R.id.headerBar);
+        View bottomActionBar = findViewById(R.id.bottomActionBar);
+
+        int baseHeaderTop = headerBar.getPaddingTop();
+        int baseHeaderLeft = headerBar.getPaddingLeft();
+        int baseHeaderRight = headerBar.getPaddingRight();
+        int baseBottomBarBottom = bottomActionBar.getPaddingBottom();
+        int baseBottomBarLeft = bottomActionBar.getPaddingLeft();
+        int baseBottomBarRight = bottomActionBar.getPaddingRight();
+
         ViewCompat.setOnApplyWindowInsetsListener(root, (view, windowInsets) -> {
-            Insets insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.ime());
-            view.setPadding(insets.left, insets.top, insets.right, insets.bottom);
-            return WindowInsetsCompat.CONSUMED;
+            Insets sysBars = windowInsets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout()
+            );
+            Insets ime = windowInsets.getInsets(WindowInsetsCompat.Type.ime());
+
+            headerBar.setPadding(
+                    baseHeaderLeft + sysBars.left,
+                    baseHeaderTop + sysBars.top,
+                    baseHeaderRight + sysBars.right,
+                    headerBar.getPaddingBottom()
+            );
+            bottomActionBar.setPadding(
+                    baseBottomBarLeft + sysBars.left,
+                    bottomActionBar.getPaddingTop(),
+                    baseBottomBarRight + sysBars.right,
+                    baseBottomBarBottom + Math.max(sysBars.bottom, ime.bottom)
+            );
+            return windowInsets;
         });
 
         database = UpiTransactionDatabase.getInstance(this);

@@ -3,20 +3,24 @@
         <item name="colorPrimary">@color/emerald_primary</item>
         <item name="colorPrimaryDark">@color/emerald_dark</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="android:statusBarColor">@color/navy_bg</item>
-        <item name="android:navigationBarColor">@color/navy_bg</item>
+        <item name="android:windowBackground">@color/pista_bg_top</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
     </style>
 
-    <style name="Theme.FinSightAIWeb.Upi" parent="Theme.Material3.Light.NoActionBar">
+    <style name="Theme.FinSightAIWeb.Upi" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/emerald_primary</item>
         <item name="colorPrimaryVariant">@color/emerald_dark</item>
         <item name="colorOnPrimary">@color/white</item>
         <item name="colorSecondary">@color/emerald_dark</item>
         <item name="colorSurface">@color/pista_card_solid</item>
+        <item name="colorOnSurface">@color/text_primary</item>
         <item name="android:windowBackground">@color/pista_bg_top</item>
-        <item name="android:statusBarColor">@color/pista_bg_top</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:navigationBarColor">@color/pista_bg_bottom</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
     </style>
 </resources>

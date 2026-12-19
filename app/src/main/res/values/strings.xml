@@ -99,6 +99,40 @@
     <string name="ref_copied">UPI reference copied</string>
     <string name="not_available">Not available</string>
 
+    <!-- Biometric Authentication -->
+    <string name="biometric_settings_desc">Biometric Security</string>
+    <string name="biometric_enable_title">Enable Biometric Login?</string>
+    <string name="biometric_enable_message">Unlock FinSight AI next time with your fingerprint, face, or device PIN instead of entering your email and password every time. Your session token is encrypted using Android Keystore.</string>
+    <string name="biometric_enable_button">Enable</string>
+    <string name="biometric_not_now_button">Not Now</string>
+    <string name="biometric_prompt_enable_title">Confirm Your Identity</string>
+    <string name="biometric_prompt_enable_subtitle">Verify with fingerprint, face, or device PIN to enable quick unlock</string>
+    <string name="biometric_prompt_unlock_title">Unlock FinSight AI</string>
+    <string name="biometric_prompt_unlock_subtitle">Use fingerprint, face, or device PIN to continue</string>
+    <string name="biometric_unlock_heading">FinSight AI Locked</string>
+    <string name="biometric_unlock_subheading">Authenticate with fingerprint, face, or device PIN to access your dashboard</string>
+    <string name="biometric_unlock_button">Unlock with Biometrics</string>
+    <string name="biometric_use_password_button">Use Email &amp; Password</string>
+    <string name="biometric_enabled_toast">Biometric login enabled</string>
+    <string name="biometric_disabled_toast">Biometric login disabled</string>
+    <string name="biometric_not_enrolled_title">Biometrics Not Enrolled</string>
+    <string name="biometric_not_enrolled_message">No fingerprint or face lock is set up on this device yet. Add one in Android Settings → Security, then enable Biometric Login from the shield icon.</string>
+    <string name="biometric_open_settings">Open Settings</string>
+    <string name="biometric_not_supported_message">Biometric authentication is not available on this device.</string>
+    <string name="biometric_session_expired">Your session has expired. Please sign in with your email and password again.</string>
+    <string name="biometric_settings_title">Biometric Login</string>
+    <string name="biometric_status_enabled">Enabled (Keystore-encrypted session)</string>
+    <string name="biometric_status_disabled">Disabled</string>
+    <string name="biometric_status_not_enrolled">Not enrolled on device</string>
+    <string name="biometric_status_unavailable">Not supported on device</string>
+    <string name="biometric_action_enable">Enable Biometric Login</string>
+    <string name="biometric_action_disable">Disable Biometric Login</string>
+    <string name="biometric_action_lock_now">Lock &amp; Test Now</string>
+    <string name="biometric_action_logout">Log Out &amp; Clear Session</string>
+    <string name="biometric_need_login_first">Please log in with your email and password first so FinSight AI can securely save your session.</string>
+    <string name="biometric_auth_failed_message">Authentication failed or cancelled. Tap Unlock to try again.</string>
+    <string name="biometric_logout_cleared_toast">Logged out and cleared biometric credentials</string>
+
     <string-array name="expense_categories">
         <item>Food &amp; Dining</item>
         <item>Groceries</item>
