@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_glass_card"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <TextView
+        android:id="@+id/tvResultBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_status_badge"
+        android:paddingStart="14dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="6dp"
+        android:textSize="12.5sp"
+        android:textStyle="bold"
+        tools:background="@color/status_unverified_bg"
+        tools:text="Success (Unverified)"
+        tools:textColor="@color/status_unverified_text" />
+
+    <TextView
+        android:id="@+id/tvResultAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="14dp"
+        android:textColor="@color/text_primary"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        tools:text="₹1,250.50" />
+
+    <TextView
+        android:id="@+id/tvResultRecipient"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/text_muted"
+        android:textSize="14sp"
+        tools:text="Fresh Mart" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="14dp"
+        android:background="@color/divider_soft" />
+
+    <TextView
+        android:id="@+id/tvResultMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="4dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        tools:text="Method: Google Pay\nCategory: Groceries\nDate: 19 Dec 2026, 11:45 AM\nReference: UPI435489201" />
+
+    <TextView
+        android:id="@+id/tvResultNotice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@color/status_unverified_bg"
+        android:lineSpacingExtra="2dp"
+        android:padding="12dp"
+        android:text="@string/result_unverified_notice"
+        android:textColor="@color/status_unverified_text"
+        android:textSize="11.5sp"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResultDone"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="@string/result_done"
+            android:textAllCaps="false"
+            android:textColor="@color/emerald_dark" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnResultHistory"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_pay_button"
+            android:stateListAnimator="@null"
+            android:text="@string/result_view_history"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

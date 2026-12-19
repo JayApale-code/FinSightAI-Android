@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Signature PhonePe purple circle -->
+    <path
+        android:fillColor="#5F259F"
+        android:pathData="M24,2 A22,22 0 1,1 23.99,2 Z" />
+    <!-- Subtle inner highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M24,3.2 A20.8,20.8 0 1,1 23.99,3.2 Z" />
+    <!-- Stylized Devanagari 'पे' glyph inspired mark -->
+    <!-- Top horizontal bar (shirorekha) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,16.8 H34 V19.6 H14 Z" />
+    <!-- Diagonal flourish above bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23.5,11.2 L29.2,17.2 L26.4,17.6 L21.2,12.2 Z" />
+    <!-- Right vertical stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26.6,18.8 H29.8 V35.2 H26.6 Z" />
+    <!-- Left curved loop joining stem -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M19.2,19.4 V25.8 C19.2,29.0 21.8,30.2 26.8,28.8" />
+</vector>

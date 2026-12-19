@@ -10,4 +10,106 @@
     <string name="error_title">Unable to reach FinSight AI</string>
     <string name="error_subtitle">Check your internet connection or wait a moment for the server to wake up, then tap Retry.</string>
     <string name="retry_button">Retry</string>
+
+    <!-- Quick action navigation -->
+    <string name="quick_pay">Pay</string>
+    <string name="quick_history">History</string>
+
+    <!-- Make Payment screen -->
+    <string name="make_payment_title">Make Payment</string>
+    <string name="make_payment_subtitle">Pick a category, then pay inside Google Pay or PhonePe</string>
+    <string name="make_payment_hero_badge">DIRECT APP PAY</string>
+    <string name="make_payment_hero_title">Scan QR, Pay Contact, or Enter UPI ID</string>
+    <string name="make_payment_hero_steps">Choose category below → Tap Pay → Select Google Pay or PhonePe → Enter recipient &amp; amount inside the app</string>
+    <string name="callback_limitation_note">Note: Opening Google Pay or PhonePe directly does not return an automatic payment callback on Android. When you switch back to FinSightAI, you can record the actual amount paid (saved as unverified) or discard if you didn\'t pay.</string>
+    <string name="pending_banner_title">Returned from %1$s?</string>
+    <string name="pending_banner_subtitle">Category: %1$s · Tap to record amount or discard</string>
+    <string name="pending_banner_action">Record</string>
+    <string name="record_payment_title">Record %1$s Payment</string>
+    <string name="record_payment_subtitle">Automatic callback isn\'t provided when launching %1$s directly. Enter the actual amount you paid — unknown amounts are never saved.</string>
+    <string name="record_amount_label">Actual Amount Paid (₹)</string>
+    <string name="record_recipient_label">Recipient Name or UPI ID (Optional)</string>
+    <string name="record_upi_ref_label">UPI Reference / UTR (Optional)</string>
+    <string name="record_status_label">Payment Status (App-Reported)</string>
+    <string name="record_save_button">Save Transaction</string>
+    <string name="record_discard_button">Didn\'t Pay</string>
+    <string name="record_discarded_toast">Pending payment discarded. Nothing was saved.</string>
+    <string name="record_saved_toast">Transaction saved as %1$s</string>
+    <string name="error_launch_app_failed">Could not open %1$s on this device.</string>
+    <string name="amount_label">Amount (₹)</string>
+    <string name="amount_hint">0.00</string>
+    <string name="amount_preview_zero">₹0.00</string>
+    <string name="recipient_name_label">Recipient Name (Optional)</string>
+    <string name="recipient_name_hint">e.g. Rahul Sharma or Fresh Mart</string>
+    <string name="recipient_upi_label">Recipient UPI ID (Optional)</string>
+    <string name="recipient_upi_hint">e.g. name@okaxis or merchant@ybl</string>
+    <string name="recipient_upi_helper">Optional — leave blank to pick recipient inside the UPI app if supported</string>
+    <string name="category_label">Expense Category</string>
+    <string name="description_label">Description (Optional)</string>
+    <string name="description_hint">What is this payment for?</string>
+    <string name="pay_button">Pay</string>
+    <string name="pay_button_with_amount">Pay %1$s</string>
+    <string name="upi_security_note">Payments are processed by Google Pay or PhonePe. Client-returned success statuses are saved as unverified until confirmed by your bank or backend.</string>
+    <string name="error_invalid_amount">Enter a valid amount greater than ₹0</string>
+    <string name="error_amount_too_large">Amount cannot exceed ₹1,00,000 per UPI transaction</string>
+    <string name="error_invalid_upi_id">Enter a valid UPI ID (example: name@bank)</string>
+    <string name="error_category_required">Select an expense category</string>
+
+    <!-- Payment app chooser (only Google Pay & PhonePe) -->
+    <string name="select_payment_app_title">Choose Payment App</string>
+    <string name="select_payment_app_subtitle">Select Google Pay or PhonePe to continue</string>
+    <string name="app_google_pay">Google Pay</string>
+    <string name="app_phonepe">PhonePe</string>
+    <string name="app_google_pay_desc">UPI · Bank Transfer · RuPay</string>
+    <string name="app_phonepe_desc">UPI · Wallet · Bank Account</string>
+    <string name="app_installed">Installed</string>
+    <string name="app_not_installed">Not installed</string>
+    <string name="error_app_not_installed">%1$s is not installed on this device. Install %1$s or choose the other option.</string>
+    <string name="error_launch_failed">Could not open %1$s for this UPI intent. Some UPI apps require a valid Recipient UPI ID.</string>
+    <string name="error_no_app_available">Neither Google Pay nor PhonePe is installed on this device.</string>
+
+    <!-- Payment result statuses -->
+    <string name="status_success_unverified">Success (Unverified)</string>
+    <string name="status_submitted">Submitted / Pending</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="result_unverified_notice">Note: This status was returned by the UPI app on your device and has NOT been independently verified by your bank or server. Check your bank/UPI app statement before assuming settlement.</string>
+    <string name="result_view_history">View History</string>
+    <string name="result_done">Done</string>
+    <string name="result_duplicate_skipped">This payment attempt was already saved.</string>
+    <string name="recipient_selected_in_app">Selected in %1$s</string>
+
+    <!-- Transaction History screen -->
+    <string name="history_title">UPI Transactions</string>
+    <string name="history_subtitle">Saved payment attempts &amp; statuses</string>
+    <string name="history_empty_title">No UPI transactions yet</string>
+    <string name="history_empty_subtitle">Tap Pay to initiate a payment through Google Pay or PhonePe. Every attempt is recorded here.</string>
+    <string name="history_summary_total">Total Recorded (incl. unverified)</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_unverified">Unverified</string>
+    <string name="history_filter_submitted">Pending</string>
+    <string name="history_filter_failed">Failed</string>
+    <string name="history_filter_other">Other</string>
+    <string name="history_new_payment">New Payment</string>
+    <string name="history_sync_note">Stored locally on device. Backend sync awaits verified Spring Boot API endpoint.</string>
+    <string name="detail_title">Transaction Details</string>
+    <string name="close">Close</string>
+    <string name="copy_ref">Copy Ref</string>
+    <string name="ref_copied">UPI reference copied</string>
+    <string name="not_available">Not available</string>
+
+    <string-array name="expense_categories">
+        <item>Food &amp; Dining</item>
+        <item>Groceries</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Bills &amp; Utilities</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Travel</item>
+        <item>Rent</item>
+        <item>Other</item>
+    </string-array>
 </resources>

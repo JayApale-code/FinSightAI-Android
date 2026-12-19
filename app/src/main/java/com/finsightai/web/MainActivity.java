@@ -1,6 +1,7 @@
 package com.finsightai.web;
 
 import android.annotation.SuppressLint;
+import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.graphics.Bitmap;
 import android.net.Uri;
@@ -26,6 +27,8 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.finsightai.web.upi.MakePaymentActivity;
+import com.finsightai.web.upi.TransactionHistoryActivity;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 
@@ -67,6 +70,11 @@ public class MainActivity extends AppCompatActivity {
         errorOverlay = findViewById(R.id.errorOverlay);
         loadingSubtitle = findViewById(R.id.loadingSubtitle);
         MaterialButton retryButton = findViewById(R.id.retryButton);
+        MaterialButton btnQuickPay = findViewById(R.id.btnQuickPay);
+        MaterialButton btnQuickHistory = findViewById(R.id.btnQuickHistory);
+
+        btnQuickPay.setOnClickListener(v -> startActivity(new Intent(this, MakePaymentActivity.class)));
+        btnQuickHistory.setOnClickListener(v -> startActivity(new Intent(this, TransactionHistoryActivity.class)));
 
         appStartUrl = getString(R.string.finsight_web_url).trim();
         Uri parsedUri = Uri.parse(appStartUrl);
@@ -118,7 +126,11 @@ public class MainActivity extends AppCompatActivity {
                         || host.endsWith(".up.railway.app"))) {
                     return false;
                 }
-                startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                try {
+                    startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                } catch (ActivityNotFoundException ignored) {
+                    // Prevent crash if no external app handles this URI scheme.
+                }
                 return true;
             }
 

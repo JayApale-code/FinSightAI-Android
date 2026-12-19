@@ -2,10 +2,53 @@
 <resources>
     <color name="emerald_primary">#10B981</color>
     <color name="emerald_dark">#047857</color>
+    <color name="emerald_deep">#065F46</color>
+    <color name="emerald_soft">#D1FAE5</color>
+    <color name="emerald_glow">#2610B981</color>
     <color name="navy_bg">#0B1426</color>
     <color name="light_bg">#EAF2F7</color>
     <color name="surface_card">#F5FFFFFF</color>
     <color name="text_primary">#0F1B2E</color>
     <color name="text_muted">#5C6B82</color>
     <color name="white">#FFFFFF</color>
+
+    <!-- Pista-white & Liquid Glass palette -->
+    <color name="pista_bg_top">#EEF6F1</color>
+    <color name="pista_bg_mid">#E3F1E8</color>
+    <color name="pista_bg_bottom">#D8ECE1</color>
+    <color name="pista_card_fill">#E8F6FAF7</color>
+    <color name="pista_card_solid">#F4F9F5</color>
+    <color name="pista_input_fill">#F0F7F2</color>
+    <color name="glass_stroke">#CCFFFFFF</color>
+    <color name="glass_stroke_emerald">#3810B981</color>
+    <color name="glass_nav_bg">#E60D1E2E</color>
+    <color name="glass_nav_stroke">#3310B981</color>
+
+    <!-- Payment status colors -->
+    <color name="status_unverified_bg">#FEF3C7</color>
+    <color name="status_unverified_text">#92400E</color>
+    <color name="status_unverified_stroke">#F59E0B</color>
+
+    <color name="status_submitted_bg">#DBEAFE</color>
+    <color name="status_submitted_text">#1E40AF</color>
+    <color name="status_submitted_stroke">#3B82F6</color>
+
+    <color name="status_failed_bg">#FEE2E2</color>
+    <color name="status_failed_text">#991B1B</color>
+    <color name="status_failed_stroke">#EF4444</color>
+
+    <color name="status_cancelled_bg">#E2E8F0</color>
+    <color name="status_cancelled_text">#334155</color>
+    <color name="status_cancelled_stroke">#94A3B8</color>
+
+    <color name="status_unknown_bg">#EDE9FE</color>
+    <color name="status_unknown_text">#5B21B6</color>
+    <color name="status_unknown_stroke">#8B5CF6</color>
+
+    <!-- App brand accents -->
+    <color name="gpay_blue">#1A73E8</color>
+    <color name="phonepe_purple">#5F259F</color>
+    <color name="divider_soft">#1F0F1B2E</color>
+    <color name="chip_unchecked_bg">#EAF3ED</color>
+    <color name="chip_checked_bg">#10B981</color>
 </resources>
